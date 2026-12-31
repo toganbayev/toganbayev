@@ -8,8 +8,11 @@ Java backend engineer for e-commerce marketplaces: three years at Halyk Market, 
 
 - **Provider integrations**: a cross-border marketplace that lives on an external provider's shared request quota: background jobs yield the quota to buyers across pods, one listing request per page open.
 - **Money path**: checkout prices from the provider's order preview, cancellations and refunds, an OData v4 export of cross-border sales to the ERP.
-- **Architecture**: author of the approved RFC that moves the partner catalog on site.
-- **Marketplace logistics**: two production services run solo with on-call, and a delivery-term service co-built with the Tech Lead.
+- **Architecture**: author of the approved RFC that moves the partner catalog on site; implementation starts in January 2027.
+
+## Before, 2023 to mid-2026
+
+- **Marketplace logistics**: solo-owned two production services, delivery-cost calculation and notifications, with releases and on-call; co-built a delivery-term service with the Tech Lead.
 
 ## Stack
 
